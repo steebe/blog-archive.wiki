@@ -23,6 +23,7 @@ The landing page of the blog will be responsible for reporting:
 
 A rough outline of the goal lies below
 
+
 ## /blog/music
 
 ## /blog/op-ed
