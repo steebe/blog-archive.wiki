@@ -21,6 +21,8 @@ The landing page of the blog will be responsible for reporting:
 * A view that reports the last five posts written in the entire blog
 * An href to the http://stevebass.me website
 
+A rough outline of the goal lies below
+
 ## /blog/music
 
 ## /blog/op-ed
